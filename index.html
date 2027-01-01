@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Trisha Srivastava - MCA Student and Aspiring Full Stack Developer. 
+        Explore my skills, projects and portfolio.">
+    <title>Trisha Srivastava | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar container">
+            <a href="#home" class="logo">
+                <img src="trishapportfolio.jpeg" alt="Trisha Srivastava">
+                <span>Trisha <span class="purple">Portfolio</span></span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="menuToggle" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero container">
+            <div class="hero-content reveal">
+                <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Trisha Srivastava</span></h1>
+
+                <h2>I'm an <span id="typing"></span><span class="cursor">|</span></h2>
+
+                <p class="description">
+                    I am an aspiring Full Stack Developer passionate about
+                    building modern, responsive and user-friendly websites.
+                    I enjoy exploring new technologies, creating innovative
+                    projects and solving real-world problems through coding.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">
+                        Explore My Work <i class="fas fa-arrow-right"></i>
+                    </a>
+
+                    <a href="Trisha- resume.pdf" download class="btn secondary">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/trisha-srivastava-a5bb68255/" target="_blank" rel="noopener">
+                        <i class="fab fa-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/srivastavatrisha" target="_blank" rel="noopener">
+                        <i class="fab fa-github"></i> GitHub
+                    </a>
+                    <a href="mailto:srivastavatrisha914@gmail.com">
+                        <i class="fas fa-envelope"></i> Email
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image reveal">
+                <div class="image-glow"></div>
+                <div class="profile-frame">
+                    <img src="trishapportfolio.jpeg" alt="Trisha Srivastava profile photo">
+                </div>
+
+                <div class="floating-card">
+                    <i class="fas fa-code"></i>
+                    <div>
+                        <strong>Web Developer</strong>
+                        <small>Turning ideas into reality</small>
+                    </div>
+                </div>
+
+                <div class="floating-icon icon-one"><i class="fab fa-html5"></i></div>
+                <div class="floating-icon icon-two"><i class="fab fa-css3-alt"></i></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <h2 class="section-title">About <span>Me</span></h2>
+                <p class="subtitle">Get to know more about me</p>
+
+                <div class="about-content">
+                    <div class="about-box reveal">
+                        <h3>Who Am I?</h3>
+                        <p>
+                            My name is Trisha Srivastava. I have completed my
+                            Bachelor of Computer Applications (BCA) and am
+                            currently pursuing my Master of Computer Applications
+                            (MCA) from Maharishi University of Information Technology.
+                        </p>
+                        <p>
+                            I have knowledge of HTML, CSS, JavaScript, PHP and MySQL.
+                            I enjoy designing websites, developing useful applications
+                            and continuously improving my technical skills.
+                        </p>
+                        <p>
+                            I am a quick learner, hardworking and enthusiastic about
+                            learning new technologies. My career goal is to become
+                            a successful Full Stack Developer.
+                        </p>
+
+                        <a href="#contact" class="btn">Let's Connect</a>
+                    </div>
+
+                    <div class="about-details reveal">
+                        <div class="detail-card">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>Education</h3>
+                            <p>MCA - Pursuing</p>
+                        </div>
+
+                        <div class="detail-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <h3>Location</h3>
+                            <p>Lucknow, Uttar Pradesh</p>
+                        </div>
+
+                        <div class="detail-card">
+                            <i class="fas fa-laptop-code"></i>
+                            <h3>Interest</h3>
+                            <p>Web Development</p>
+                        </div>
+
+                        <div class="detail-card">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Career Goal</h3>
+                            <p>Full Stack Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title">My <span>Skills</span></h2>
+                <p class="subtitle">Technologies and tools I work with</p>
+
+                <div class="skills-container">
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><i class="fab fa-html5"></i>
+                            <h3>HTML5</h3>
+                        </div>
+                        <div class="progress"><span style="--progress:90%"></span></div>
+                        <p>90%</p>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><i class="fab fa-css3-alt"></i>
+                            <h3>CSS3</h3>
+                        </div>
+                        <div class="progress"><span style="--progress:85%"></span></div>
+                        <p>85%</p>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><i class="fab fa-js"></i>
+                            <h3>JavaScript</h3>
+                        </div>
+                        <div class="progress"><span style="--progress:70%"></span></div>
+                        <p>70%</p>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><i class="fab fa-php"></i>
+                            <h3>PHP</h3>
+                        </div>
+                        <div class="progress"><span style="--progress:65%"></span></div>
+                        <p>65%</p>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><i class="fas fa-database"></i>
+                            <h3>MySQL</h3>
+                        </div>
+                        <div class="progress"><span style="--progress:65%"></span></div>
+                        <p>65%</p>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><i class="fab fa-react"></i>
+                            <h3>React JS</h3>
+                        </div>
+                        <div class="progress"><span style="--progress:40%"></span></div>
+                        <p>40%</p>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><i class="fab fa-python"></i>
+                            <h3>Python</h3>
+                        </div>
+                        <div class="progress"><span style="--progress:50%"></span></div>
+                        <p>50%</p>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><i class="fab fa-bootstrap"></i>
+                            <h3>Bootstrap</h3>
+                        </div>
+                        <div class="progress"><span style="--progress:60%"></span></div>
+                        <p>60%</p>
+                    </div>
+
+                    <div class="skill-card reveal">
+                        <div class="skill-heading"><i class="fab fa-github"></i>
+                            <h3>Git & GitHub</h3>
+                        </div>
+                        <div class="progress"><span style="--progress:55%"></span></div>
+                        <p>55%</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title">My <span>Projects</span></h2>
+                <p class="subtitle">Some projects I have worked on</p>
+
+                <div class="filter-buttons">
+                    <button class="filter active" data-filter="all">All</button>
+                    <button class="filter" data-filter="frontend">Frontend</button>
+                    <button class="filter" data-filter="fullstack">Full Stack</button>
+                </div>
+
+                <div class="projects-container">
+
+                    <div class="project-card reveal" data-category="fullstack">
+                        <div class="project-icon"><i class="fas fa-house"></i></div>
+                        <h3>Real Estate Website</h3>
+                        <p>
+                            A property listing platform where users can explore
+                            properties based on location, price and area.
+                        </p>
+                        <div class="tech-tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/srivastavatrisha" target="_blank" rel="noopener">GitHub <i
+                                    class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="frontend">
+                        <div class="project-icon"><i class="fas fa-laptop"></i></div>
+                        <h3>Technova Landing Page</h3>
+                        <p>
+                            A modern and responsive technology company landing
+                            page with navigation and interactive elements.
+                        </p>
+                        <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/srivastavatrisha" target="_blank" rel="noopener">
+                                GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="fullstack">
+                        <div class="project-icon"><i class="fas fa-school"></i></div>
+                        <h3>School Management System</h3>
+                        <p>
+                            A school dashboard designed to manage student records,
+                            attendance and administrative information.
+                        </p>
+                        <div class="tech-tags"><span>PHP</span><span>MySQL</span><span>CSS</span><span>JS</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/srivastavatrisha" target="_blank" rel="noopener">
+                                GitHub <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="frontend">
+                        <div class="project-icon"><i class="fas fa-key"></i></div>
+                        <h3>Password Generator</h3>
+                        <p>
+                            A JavaScript application that generates random and
+                            secure passwords with customizable options.
+                        </p>
+                        <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/srivastavatrisha" target="_blank" rel="noopener">GitHub <i
+                                    class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="frontend">
+                        <div class="project-icon"><i class="fas fa-stopwatch"></i></div>
+                        <h3>Stopwatch Application</h3>
+                        <p>
+                            A simple stopwatch with start, pause and reset
+                            functionality using JavaScript.
+                        </p>
+                        <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/srivastavatrisha" target="_blank" rel="noopener">GitHub <i
+                                    class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="project-card reveal" data-category="frontend">
+                        <div class="project-icon"><i class="fas fa-user-circle"></i></div>
+                        <h3>Personal Portfolio</h3>
+                        <p>
+                            A responsive portfolio website showcasing my education,
+                            technical skills, projects and contact information.
+                        </p>
+                        <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/srivastavatrisha" target="_blank" rel="noopener">GitHub <i
+                                    class="fas fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section -->
+        <section id="certificates" class="section certificates-section">
+            <div class="container">
+                <h2 class="section-title">My <span>Certificates</span></h2>
+                <p class="subtitle">Learning and growing every day</p>
+
+                <div class="certificate-container">
+                    <div class="certificate-card reveal">
+                        <i class="fas fa-award"></i>
+                        <h3>Python Certification</h3>
+                        <p>Python Programming Course</p>
+                        <span>Add your certificate details here</span>
+                    </div>
+
+                    <div class="certificate-card reveal">
+                        <i class="fas fa-certificate"></i>
+                        <h3>Web Development</h3>
+                        <p>HTML, CSS and JavaScript</p>
+                        <span>Add your certificate details here</span>
+                    </div>
+
+                    <div class="certificate-card reveal">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Internship Training</h3>
+                        <p>Practical Project Development</p>
+                        <span>Add your certificate details here</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title">Contact <span>Me</span></h2>
+                <p class="subtitle">Have a project or opportunity? Let's talk!</p>
+
+                <div class="contact-content">
+                    <div class="contact-info reveal">
+                        <h3>Let's Work Together!</h3>
+                        <p>Feel free to contact me for internships, job opportunities, collaborations or any development
+                            projects.</p>
+
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div><strong>Email</strong>
+                                <p>srivastavatrisha914@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div><strong>Location</strong>
+                                <p>Lucknow, Uttar Pradesh</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <div><strong>LinkedIn</strong>
+                                <p>Connect with me professionally</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="contactForm" class="contact-form reveal">
+                        <input type="text" id="name" placeholder="Your Name" required minlength="2">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                        <input type="text" id="subject" placeholder="Subject" required>
+                        <textarea id="message" placeholder="Write your message..." required minlength="10"></textarea>
+
+                        <button type="submit" class="btn">
+                            Send Message <i class="fas fa-paper-plane"></i>
+                        </button>
+
+                        <p id="formStatus" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h3>Trisha Srivastava</h3>
+            <p>Aspiring Full Stack Developer | MCA Student</p>
+
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/trisha-srivastava-a5bb68255/" target="_blank" rel="noopener"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/srivastavatrisha" target="_blank" rel="noopener"><i
+                        class="fab fa-github"></i></a>
+                <a href="mailto:srivastavatrisha914@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <p>Designed & Developed with ❤️ by Trisha</p>
+            <p>© <span id="year"></span> All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
